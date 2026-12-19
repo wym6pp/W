@@ -24,7 +24,9 @@ request if ${url} ~= /^https?:\/\/m\.360buyimg\.com\/mobilecms\/s1125x2436_jfs/i
 # 京东小家 开屏广告
 # hostname = api.smart.jd.com
 request if ${url} ~= /^https?:\/\/api\.smart\.jd\.com\/c\/service\/getLoadingLinks/i then reject(200)
+#邮储银行 #开屏广告弹窗广告 #主机名login-service.mobile-bank.psbc.com
+^https://login-service\.mobile-bank\.psbc\.com(?::443)?/sn00/api/public/v1/getStartUpAdvPicture/T020078(?:\?.*)?$ reject
 
 [MITM]
-hostname = m.360buyimg.com, api.smart.jd.com, -client.app.coc.10086.cn, -image.mybank.icbc.com.cn
+hostname = m.360buyimg.com, api.smart.jd.com,login-service.mobile-bank.psbc.com,-client.app.coc.10086.cn, -image.mybank.icbc.com.cn
 
