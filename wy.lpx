@@ -28,5 +28,5 @@ request if ${url} ~= /^https?:\/\/api\.smart\.jd\.com\/c\/service\/getLoadingLin
 ^https://login-service\.mobile-bank\.psbc\.com(?::443)?/sn00/api/public/v1/getStartUpAdvPicture/T020078(?:\?.*)?$ reject
 
 [MITM]
-hostname = m.360buyimg.com, api.smart.jd.com,login-service.mobile-bank.psbc.com,-client.app.coc.10086.cn, -image.mybank.icbc.com.cn
+hostname = m.360buyimg.com, api.smart.jd.com, login-service.mobile-bank.psbc.com, -client.app.coc.10086.cn, -image.mybank.icbc.com.cn
 
